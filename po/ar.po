@@ -10600,3 +10600,6 @@ msgstr ""
 msgid "Windows can't read text in any of your languages. Add a language with its optical character recognition in Windows Settings, Time & language."
 msgstr ""
 
+msgid "No chats waiting for your reply"
+msgstr ""
+
