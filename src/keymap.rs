@@ -24,6 +24,7 @@ pub mod message_list {
 	pub const STATUS: &str = "message_status";
 	pub const TRANSCRIBE: &str = "message_transcribe";
 	pub const READ_PHOTO_TEXT: &str = "message_read_photo_text";
+	pub const REMIND: &str = "message_remind";
 }
 
 pub mod voice {
@@ -313,6 +314,7 @@ pub const ACTIONS: &[ActionDef] = &[
 		label: "Photo: read the text in it",
 		default: "O",
 	},
+	ActionDef { id: message_list::REMIND, menu_id: None, tab: 6, label: "Remind me of the message", default: "M" },
 	ActionDef {
 		id: message_list::SELECTION_MODE,
 		menu_id: None,

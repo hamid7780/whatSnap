@@ -506,6 +506,8 @@ pub enum UiCommand {
 		message_id: String,
 		again: bool,
 	},
+	/// Set a reminder for a message of the open chat, or take it back.
+	RemindAboutMessage(String),
 	/// Read the text in a photo with the OCR built into Windows.
 	ReadPhotoText(String),
 	/// A photo's text, read off the UI thread.
